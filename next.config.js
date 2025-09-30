@@ -1,10 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   eslint: {
-    ignoreDuringBuilds: true, // 🚫 Ignora ESLint en builds
+    // Ignora errores de ESLint durante build en Vercel
+    ignoreDuringBuilds: true,
   },
   typescript: {
-    ignoreBuildErrors: true,  // 🚫 Ignora TS en builds
+    // Ignora errores de TS durante build en Vercel
+    ignoreBuildErrors: true,
   },
 };
 
