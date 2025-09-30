@@ -5,7 +5,7 @@ import { supabase } from '@/lib/supabase';
 import { Profile } from '@/types';
 
 export function useAuth() {
-  const [user, setUser] = useState<any>(null);
+  const [user, setUser] = useState<unknown>(null);
   const [profile, setProfile] = useState<Profile | null>(null);
   const [loading, setLoading] = useState(true);
 

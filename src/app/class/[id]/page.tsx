@@ -16,7 +16,7 @@ export default function ClassPage() {
   const classId = params.id as string;
   const { profile, loading: authLoading } = useAuth();
   const { attendances, loading: attendancesLoading } = useAttendances(classId, profile as Profile | null);
-  const [classData, setClassData] = useState<any>(null);
+  const [classData, setClassData] = useState<unknown>(null);
   const [marking, setMarking] = useState(false);
   const [creatingRoom, setCreatingRoom] = useState(false);
   const router = useRouter();

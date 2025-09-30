@@ -18,6 +18,7 @@ export const config = {
   matcher: [
     '/student-dashboard/:path*',
     '/professor-dashboard/:path*',
-    '/create-course/:path*'
+    '/create-course/:path*',
+    '/api/:path*' // 🔒 protege todas tus rutas API también
   ]
 };
